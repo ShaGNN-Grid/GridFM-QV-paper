@@ -1,0 +1,14 @@
+artifact_uri: file:C:\Users\srrp\Desktop\Discover_DK_OPF\qu_experiment\runs_ablation_cosine\GridFM_PF_MSEonly_cosine_s1\train/998474553909644942/8bb5be279370422980f915cc3e29cb9d/artifacts
+end_time: 1793354537697
+entry_point_name: ''
+experiment_id: '998474553909644942'
+lifecycle_stage: active
+run_id: 8bb5be279370422980f915cc3e29cb9d
+run_name: GridFM_PF_MSEonly_cosine_s1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1793342546718
+status: 4
+tags: []
+user_id: srrp

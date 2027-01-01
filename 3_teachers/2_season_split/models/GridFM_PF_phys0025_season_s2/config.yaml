@@ -1,0 +1,55 @@
+seed: 2
+verbose: true
+task:
+  task_name: PowerFlowB2
+  qu_info: C:/Users/srrp/Desktop/Discover_DK_OPF/GridFM_QV_work/3_teachers/physics_ablation/season_split/data/dk118_qu/qu_info.pt
+  qu_input_features: []
+data:
+  baseMVA: 100
+  mask_value: 0.0
+  normalization: HeteroDataMVANormalizer
+  networks:
+  - dk118_qu
+  scenarios:
+  - 1000000
+  split_from_existing_files: C:/Users/srrp/Desktop/Discover_DK_OPF/GridFM_QV_work/3_teachers/physics_ablation/season_split/data/dk118_qu/splits
+  val_ratio: 0.15
+  test_ratio: 0.15
+  workers: 8
+model:
+  attention_head: 8
+  edge_dim: 10
+  hidden_size: 48
+  input_bus_dim: 15
+  input_gen_dim: 6
+  output_bus_dim: 2
+  output_gen_dim: 1
+  num_layers: 12
+  type: GNS_heterogeneous
+optimizer:
+  beta1: 0.9
+  beta2: 0.999
+  learning_rate: 0.0005
+  lr_decay: 0.7
+  lr_patience: 5
+  scheduler: cosine
+  warmup_epochs: 5
+  min_lr: 1.0e-06
+training:
+  batch_size: 64
+  epochs: 200
+  loss_weights:
+  - 0.025
+  - 0.975
+  losses:
+  - LayeredWeightedPhysics
+  - MaskedBusMSE
+  loss_args:
+  - base_weight: 0.5
+  - {}
+  accelerator: auto
+  devices: auto
+  strategy: auto
+callbacks:
+  patience: 100
+  tol: 0

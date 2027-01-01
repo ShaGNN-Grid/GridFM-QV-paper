@@ -1,0 +1,205 @@
+﻿[T1a_ref_p002] changes {'ref_shift': 0.02} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 84 s
+401/1196 2026-03-04T18:00:00+00:00 converged=True 159 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 236 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 314 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 394 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 481 s
+checks: {'law_max_err_mvar': 0.0001648767627102643, 'mean_abs_ideal_minus_truth_mvar': 3.457500828227723e-05, 'qu_buses_are_pq': True, 'vm_min': 0.914662917701039, 'vm_max': 1.0687720989511325}
+[T1a_ref_p002] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T1a_ref_p002 | solved 1189/1196 | 8.1 min
+[T1a_ref_m002] changes {'ref_shift': -0.02} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 93 s
+401/1196 2026-03-04T18:00:00+00:00 converged=True 185 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 272 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 355 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 444 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 531 s
+checks: {'law_max_err_mvar': 0.0001288540306125796, 'mean_abs_ideal_minus_truth_mvar': 1.629440215394697e-05, 'qu_buses_are_pq': True, 'vm_min': 0.9014763340676661, 'vm_max': 1.0468427703596659}
+[T1a_ref_m002] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T1a_ref_m002 | solved 1188/1196 | 8.9 min
+[T1b_droop_x2] changes {'droop_scale': 2.0} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 74 s
+401/1196 2026-03-04T18:00:00+00:00 converged=True 144 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 214 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 284 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 356 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 429 s
+checks: {'law_max_err_mvar': 0.00010381277195392613, 'mean_abs_ideal_minus_truth_mvar': 1.7757720403428165e-05, 'qu_buses_are_pq': True, 'vm_min': 0.8923259711303887, 'vm_max': 1.073742675270854}
+[T1b_droop_x2] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T1b_droop_x2 | solved 1195/1196 | 7.2 min
+[T1b_droop_x05] changes {'droop_scale': 0.5} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 93 s
+401/1196 2026-03-04T18:00:00+00:00 converged=True 179 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 263 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 339 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 418 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 501 s
+checks: {'law_max_err_mvar': 0.00025629452390774077, 'mean_abs_ideal_minus_truth_mvar': 5.21155351919147e-05, 'qu_buses_are_pq': True, 'vm_min': 0.9127677582567747, 'vm_max': 1.0510854912303398}
+[T1b_droop_x05] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T1b_droop_x05 | solved 1183/1196 | 8.4 min
+[T1c_random_curves] changes {'random_curves': 0} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 79 s
+401/1196 2026-03-04T18:00:00+00:00 converged=True 153 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 227 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 300 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 375 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 451 s
+checks: {'law_max_err_mvar': 0.0002159895072792531, 'mean_abs_ideal_minus_truth_mvar': 3.268056432047247e-05, 'qu_buses_are_pq': True, 'vm_min': 0.8994831558412535, 'vm_max': 1.0627660422735496}
+[T1c_random_curves] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T1c_random_curves | solved 1196/1196 | 7.6 min
+[T2_gain_09] changes {'q_gain': 0.9} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 80 s
+401/1196 2026-03-04T18:00:00+00:00 converged=True 157 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 232 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 309 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 386 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 463 s
+checks: {'law_max_err_mvar': 0.00011744096615751154, 'mean_abs_ideal_minus_truth_mvar': 2.349328560550142, 'qu_buses_are_pq': True, 'vm_min': 0.8916572210866597, 'vm_max': 1.0587135026699879}
+[T2_gain_09] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T2_gain_09 | solved 1196/1196 | 7.8 min
+[T2_gain_11] changes {'q_gain': 1.1} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 92 s
+401/1196 2026-03-04T18:00:00+00:00 converged=True 178 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 260 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 343 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 426 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 510 s
+checks: {'law_max_err_mvar': 0.00013273068174513014, 'mean_abs_ideal_minus_truth_mvar': 2.138572077868883, 'qu_buses_are_pq': True, 'vm_min': 0.8973952046426709, 'vm_max': 1.0540236417214273}
+[T2_gain_11] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T2_gain_11 | solved 1196/1196 | 8.6 min
+site swaps:
+  wind 73->77 (DK2)
+  wind 4->55 (DK1)
+  wind 89->110 (DK2)
+  wind 111->104 (DK2)
+[T3a_swap4_d0] changes {'swap': 4, 'swap_seed': 0} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 104 s
+401/1196 2026-03-04T18:00:00+00:00 converged=False 206 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 308 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 402 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 500 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 600 s
+checks: {'law_max_err_mvar': 0.00011935749698110953, 'mean_abs_ideal_minus_truth_mvar': 2.3359876941772953e-05, 'qu_buses_are_pq': True, 'vm_min': 0.9623126752567908, 'vm_max': 1.0566321084330432}
+[T3a_swap4_d0] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T3a_swap4_d0 | solved 1081/1196 | 10.1 min
+site swaps:
+  wind 100->112 (DK2)
+  solar 54->66 (DK1)
+  solar 103->85 (DK2)
+  solar 27->90 (DK2)
+[T3a_swap4_d1] changes {'swap': 4, 'swap_seed': 1} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 83 s
+401/1196 2026-03-04T18:00:00+00:00 converged=True 160 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 238 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 317 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 397 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 474 s
+checks: {'law_max_err_mvar': 0.00015279108513027717, 'mean_abs_ideal_minus_truth_mvar': 2.3739317506701294e-05, 'qu_buses_are_pq': True, 'vm_min': 0.9126324290014314, 'vm_max': 1.0561256638900625}
+[T3a_swap4_d1] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T3a_swap4_d1 | solved 1196/1196 | 8.0 min
+site swaps:
+  wind 6->56 (DK1)
+  solar 32->72 (DK2)
+  solar 103->105 (DK2)
+  solar 59->55 (DK1)
+[T3a_swap4_d2] changes {'swap': 4, 'swap_seed': 2} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 85 s
+401/1196 2026-03-04T18:00:00+00:00 converged=True 167 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 254 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 337 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 435 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 522 s
+checks: {'law_max_err_mvar': 0.00010431153468259957, 'mean_abs_ideal_minus_truth_mvar': 2.497524572924445e-05, 'qu_buses_are_pq': True, 'vm_min': 0.9374358817738636, 'vm_max': 1.0549309195639678}
+[T3a_swap4_d2] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T3a_swap4_d2 | solved 1162/1196 | 8.8 min
+site swaps:
+  wind 73->77 (DK2)
+  wind 4->55 (DK1)
+  wind 89->110 (DK2)
+  wind 111->104 (DK2)
+  solar 32->112 (DK2)
+  wind 87->70 (DK2)
+  solar 31->72 (DK2)
+  solar 103->76 (DK2)
+[T3a_swap8_d0] changes {'swap': 8, 'swap_seed': 0} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 102 s
+401/1196 2026-03-04T18:00:00+00:00 converged=False 210 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 311 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 400 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 488 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 582 s
+checks: {'law_max_err_mvar': 0.00011939905006030926, 'mean_abs_ideal_minus_truth_mvar': 2.3451379261984268e-05, 'qu_buses_are_pq': True, 'vm_min': 0.9651514051455795, 'vm_max': 1.0568477097046605}
+[T3a_swap8_d0] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T3a_swap8_d0 | solved 1067/1196 | 9.8 min
+site swaps:
+  wind 100->112 (DK2)
+  solar 54->66 (DK1)
+  solar 103->85 (DK2)
+  solar 27->90 (DK2)
+  solar 24->70 (DK2)
+  wind 89->92 (DK2)
+  wind 19->62 (DK1)
+  wind 25->91 (DK2)
+[T3a_swap8_d1] changes {'swap': 8, 'swap_seed': 1} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 86 s
+401/1196 2026-03-04T18:00:00+00:00 converged=True 169 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 254 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 339 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 426 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 516 s
+checks: {'law_max_err_mvar': 0.00015240700831545273, 'mean_abs_ideal_minus_truth_mvar': 2.3985518529302488e-05, 'qu_buses_are_pq': True, 'vm_min': 0.9549714305901544, 'vm_max': 1.0665252482423608}
+[T3a_swap8_d1] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T3a_swap8_d1 | solved 1193/1196 | 8.7 min
+site swaps:
+  wind 6->56 (DK1)
+  solar 32->72 (DK2)
+  solar 103->105 (DK2)
+  solar 59->55 (DK1)
+  wind 25->99 (DK2)
+  solar 31->74 (DK2)
+  wind 89->104 (DK2)
+  solar 27->92 (DK2)
+[T3a_swap8_d2] changes {'swap': 8, 'swap_seed': 2} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 86 s
+401/1196 2026-03-04T18:00:00+00:00 converged=True 169 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 251 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 338 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 427 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 512 s
+checks: {'law_max_err_mvar': 0.00010409638604214067, 'mean_abs_ideal_minus_truth_mvar': 2.378708309047658e-05, 'qu_buses_are_pq': True, 'vm_min': 0.9428434076085701, 'vm_max': 1.0615709045719803}
+[T3a_swap8_d2] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T3a_swap8_d2 | solved 1189/1196 | 8.6 min
+site swaps:
+  solar 32->74 (DK2)
+  wind 87->76 (DK2)
+  wind 89->91 (DK2)
+  solar 27->107 (DK2)
+  solar 24->112 (DK2)
+  solar 31->70 (DK2)
+[T3b_cluster6] changes {'cluster': 6, 'swap_seed': 0} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 84 s
+401/1196 2026-03-04T18:00:00+00:00 converged=True 162 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 243 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 324 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 407 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 489 s
+checks: {'law_max_err_mvar': 0.00011935932098339208, 'mean_abs_ideal_minus_truth_mvar': 2.3606239791232447e-05, 'qu_buses_are_pq': True, 'vm_min': 0.9333971343951751, 'vm_max': 1.0540131848222003}
+[T3b_cluster6] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\T3b_cluster6 | solved 1196/1196 | 8.2 min
+site swaps:
+  wind 73->77 (DK2)
+  wind 4->55 (DK1)
+  wind 89->110 (DK2)
+  wind 111->104 (DK2)
+[S2_combined] changes {'random_curves': 0, 'q_gain': 0.9, 'swap': 4, 'swap_seed': 0} | solving 1196 test hours
+1/1196 2025-10-06T22:00:00+00:00 converged=True 3 s
+201/1196 2025-12-29T08:00:00+00:00 converged=True 77 s
+401/1196 2026-03-04T18:00:00+00:00 converged=True 151 s
+601/1196 2026-04-25T01:00:00+00:00 converged=True 225 s
+801/1196 2026-06-13T09:00:00+00:00 converged=True 299 s
+1001/1196 2026-07-24T17:00:00+00:00 converged=True 380 s
+1196/1196 2026-08-27T21:00:00+00:00 converged=True 457 s
+checks: {'law_max_err_mvar': 0.00016465177864155578, 'mean_abs_ideal_minus_truth_mvar': 1.962675091467278, 'qu_buses_are_pq': True, 'vm_min': 0.9355632262911134, 'vm_max': 1.0829027408704959}
+[S2_combined] written C:\Users\srrp\Desktop\Discover_DK_OPF\discover_dk_organized\data_panda\ood\sets\S2_combined | solved 1186/1196 | 7.7 min
+DONE

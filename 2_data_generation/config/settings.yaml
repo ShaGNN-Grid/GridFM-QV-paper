@@ -1,0 +1,27 @@
+# Settings of the DK-118 data generation (read by pipeline/inputs.py). All paths are relative to this file.
+synchronous_voltage_control: all   # all synchronous units regulate V until Q limits; discover_original keeps only original controls
+scale: ieee_peak_complete          # or a positive number applied to ALL P budgets
+sources:
+  case: ../base_data/grid/pglib_opf_case118_ieee.m
+  settlement: ../base_data/energinet/settlement.csv
+  mapping: ../base_data/zones/zonal_map.csv
+  site_roles: ../base_data/generators/site_roles.csv # generator and HVDC roles; made by base_data/generators/make_site_roles.ipynb
+capacity:
+  renewable_peak_headroom: 1.20
+  synchronous_peak_headroom: 1.10
+reactive:
+  renewable_q_fraction: 0.33       # Qmax / rated active P, not Q / hourly production
+  inverter_s_over_p: 1.06
+  night_q_available: true
+  synchronous_q_min_fraction: -0.20
+  synchronous_q_max_fraction: 0.40
+  load_q_factor: 1.0
+  synchronous_pq_q_fraction: 0.0
+volt_var:
+  v_points: [0.94, 0.99, 1.01, 1.06]
+  voltage_setpoint: 1.0
+hvdc:
+  great_belt: measured_ends       # measured_ends | lossless_midpoint; both use fixed PQ ports
+  q_over_p: 0.0                   # fixed Q/P proxy; no converter control or losses
+branches:
+  discover_six_uprates: true

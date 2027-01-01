@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+processed/
+*.ckpt
+3_teachers/code/data
+3_teachers/code/check/
+WORKING_COPY.md
+3_teachers/2_season_split/data/dk118_qu/raw

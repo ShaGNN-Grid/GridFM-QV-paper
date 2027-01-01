@@ -1,0 +1,4 @@
+model,Vm MAE (pu),Vm RMSE (pu),Vm MAE Q(U) (pu),Vm RMSE Q(U) (pu),Va MAE (deg),Va RMSE (deg),Va MAE Q(U) (deg),PBE mean (MVA),PBE mean Q(U) (MVA),PBE p95 (MVA),PBE max (MVA),viol limits n_true,viol limits recall,viol limits precision,viol limits F1,viol band n_true,viol band recall,viol band precision,viol band F1,Qg MAE Q(U) (Mvar),Pg MAE Q(U) (MW)
+CurveCentre,,,,,,,,,,,,,,,,,,,,,
+TrainMean,,,,,,,,,,,,,,,,,,,,,
+Base1_w0025,0.001027193958857046,0.0012476825828354945,0.0014045199132905635,0.0014328760110389627,0.32970891460336127,0.38378230159650745,0.37179880766907336,3.0768034442340295,4.913244242312465,13.195334564463122,431.7435171649616,0.0,0.0,,0.0,0.0,0.026959772023478268,0.31349465611925836,0.05666999186499611,4.705483733018981,0.0

@@ -1,0 +1,77 @@
+{
+ "design": "Seasons (contiguous local dates): autumn 2025-10-07..11-30, winter 12-01..02-28, spring 03-01..05-31,\nsummer 2026-06-01..09-01. Per season one contiguous TEST block and one contiguous VAL block, sized in proportion\nto the season length (8/14/14/14 days each, 50 + 50 days as in the random-day split). VAL starts at 20 % of the\nseason, TEST at 60 %; one buffer day before and after every TEST block is excluded from all splits, so no\ntraining hour touches a test hour. Everything else is TRAIN.",
+ "blocks": {
+  "autumn": {
+   "days": 55,
+   "val": [
+    "2025-10-18",
+    "2025-10-25"
+   ],
+   "test": [
+    "2025-11-09",
+    "2025-11-16"
+   ],
+   "buffer": [
+    "2025-11-08",
+    "2025-11-17"
+   ]
+  },
+  "winter": {
+   "days": 90,
+   "val": [
+    "2025-12-19",
+    "2026-01-01"
+   ],
+   "test": [
+    "2026-01-24",
+    "2026-02-06"
+   ],
+   "buffer": [
+    "2026-01-23",
+    "2026-02-07"
+   ]
+  },
+  "spring": {
+   "days": 92,
+   "val": [
+    "2026-03-19",
+    "2026-04-01"
+   ],
+   "test": [
+    "2026-04-25",
+    "2026-05-08"
+   ],
+   "buffer": [
+    "2026-04-24",
+    "2026-05-09"
+   ]
+  },
+  "summer": {
+   "days": 93,
+   "val": [
+    "2026-06-20",
+    "2026-07-03"
+   ],
+   "test": [
+    "2026-07-27",
+    "2026-08-09"
+   ],
+   "buffer": [
+    "2026-07-26",
+    "2026-08-10"
+   ]
+  }
+ },
+ "days_per_split": {
+  "train": 222,
+  "val": 50,
+  "test": 50,
+  "buffer": 8
+ },
+ "hours_per_split": {
+  "train": 5293,
+  "val": 1199,
+  "test": 1199,
+  "buffer": 191
+ }
+}

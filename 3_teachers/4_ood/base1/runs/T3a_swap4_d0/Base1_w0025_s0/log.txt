@@ -1,0 +1,38 @@
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
+You are using a CUDA device ('NVIDIA RTX 4500 Ada Generation') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+Experiment with name dk118_qu not found. Creating it.
+C:\Users\srrp\Desktop\Discover_DK_OPF\GridFM_QV_work\1_gridfm_base\gridfm-graphkit-main\gridfm_graphkit\datasets\hetero_powergrid_datamodule.py:178: UserWarning: Requested number of scenarios (1000000) exceeds dataset size (1081). Using the full dataset instead.
+  warnings.warn(
+C:\Users\srrp\Desktop\Discover_DK_OPF\GridFM_QV_work\1_gridfm_base\gridfm-graphkit-main\gridfm_graphkit\datasets\hetero_powergrid_datamodule.py:189: UserWarning: `data.scenarios` is ignored when `split_from_existing_files` is set; train/val/test scenario ids are loaded from the provided split files.
+  warnings.warn(
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Loading model weights from C:\Users\srrp\Desktop\Discover_DK_OPF\GridFM_QV_work\3_teachers\final_w0025\models\GridFM_PF_noParkQ_phys0025_cosine_s0\train\934413895402274347\f4b3f9636b3a41d1bf6920d50e8ee42f\artifacts\model\best_model_state_dict.pt
+Loaded normalizer stats from C:\Users\srrp\Desktop\Discover_DK_OPF\GridFM_QV_work\3_teachers\final_w0025\models\GridFM_PF_noParkQ_phys0025_cosine_s0\train\934413895402274347\f4b3f9636b3a41d1bf6920d50e8ee42f\artifacts\stats\normalizer_stats.pt
+split='train' len(split_indices)=16
+split='val' len(split_indices)=16
+split='test' len(split_indices)=1081
+Restoring normalizer for dk118_qu from saved stats
+Testing: |          | 0/? [00:00<?, ?it/s]C:\Users\srrp\anaconda3\envs\gridfm311-cuda\Lib\site-packages\lightning\pytorch\trainer\connectors\data_connector.py:378: You have overridden `transfer_batch_to_device` in `LightningModule` but have passed in a `LightningDataModule`. It will use the implementation from `LightningModule` instance.
+C:\Users\srrp\anaconda3\envs\gridfm311-cuda\Lib\site-packages\lightning\pytorch\trainer\connectors\data_connector.py:378: You have overridden `on_after_batch_transfer` in `LightningModule` but have passed in a `LightningDataModule`. It will use the implementation from `LightningModule` instance.
+Testing: |          | 0/? [00:00<?, ?it/s]Testing DataLoader 0:   0%|          | 0/17 [00:00<?, ?it/s]Testing DataLoader 0:   6%|▌         | 1/17 [00:00<00:10,  1.55it/s]Testing DataLoader 0:  12%|█▏        | 2/17 [00:00<00:05,  2.73it/s]Testing DataLoader 0:  18%|█▊        | 3/17 [00:00<00:03,  3.65it/s]Testing DataLoader 0:  24%|██▎       | 4/17 [00:00<00:02,  4.40it/s]Testing DataLoader 0:  29%|██▉       | 5/17 [00:00<00:02,  5.06it/s]Testing DataLoader 0:  35%|███▌      | 6/17 [00:01<00:01,  5.57it/s]Testing DataLoader 0:  41%|████      | 7/17 [00:01<00:01,  6.02it/s]Testing DataLoader 0:  47%|████▋     | 8/17 [00:01<00:01,  6.42it/s]Testing DataLoader 0:  53%|█████▎    | 9/17 [00:01<00:01,  6.79it/s]Testing DataLoader 0:  59%|█████▉    | 10/17 [00:01<00:00,  7.08it/s]Testing DataLoader 0:  65%|██████▍   | 11/17 [00:01<00:00,  7.35it/s]Testing DataLoader 0:  71%|███████   | 12/17 [00:01<00:00,  7.60it/s]Testing DataLoader 0:  76%|███████▋  | 13/17 [00:01<00:00,  7.81it/s]Testing DataLoader 0:  82%|████████▏ | 14/17 [00:01<00:00,  8.02it/s]Testing DataLoader 0:  88%|████████▊ | 15/17 [00:01<00:00,  8.20it/s]Testing DataLoader 0:  94%|█████████▍| 16/17 [00:01<00:00,  8.36it/s]Testing DataLoader 0: 100%|██████████| 17/17 [00:01<00:00,  8.53it/s]Testing DataLoader 0: 100%|██████████| 17/17 [00:01<00:00,  8.51it/s]C:\Users\srrp\anaconda3\envs\gridfm311-cuda\Lib\site-packages\numpy\lib\_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+C:\Users\srrp\anaconda3\envs\gridfm311-cuda\Lib\site-packages\numpy\lib\_function_base_impl.py:3024: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+C:\Users\srrp\anaconda3\envs\gridfm311-cuda\Lib\site-packages\numpy\lib\_function_base_impl.py:3023: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+
+Setup already done for stage=TrainerFn.PREDICTING, skipping...
+Predicting: |          | 0/? [00:00<?, ?it/s]Predicting: |          | 0/? [00:00<?, ?it/s]Predicting DataLoader 0:   0%|          | 0/17 [00:00<?, ?it/s]Predicting DataLoader 0:   6%|▌         | 1/17 [00:00<00:05,  3.01it/s]Predicting DataLoader 0:  12%|█▏        | 2/17 [00:00<00:03,  4.94it/s]Predicting DataLoader 0:  18%|█▊        | 3/17 [00:00<00:02,  6.29it/s]Predicting DataLoader 0:  24%|██▎       | 4/17 [00:00<00:01,  7.30it/s]Predicting DataLoader 0:  29%|██▉       | 5/17 [00:00<00:01,  8.17it/s]Predicting DataLoader 0:  35%|███▌      | 6/17 [00:00<00:01,  8.68it/s]Predicting DataLoader 0:  41%|████      | 7/17 [00:00<00:01,  9.23it/s]Predicting DataLoader 0:  47%|████▋     | 8/17 [00:00<00:00,  9.59it/s]Predicting DataLoader 0:  53%|█████▎    | 9/17 [00:00<00:00,  9.99it/s]Predicting DataLoader 0:  59%|█████▉    | 10/17 [00:00<00:00, 10.24it/s]Predicting DataLoader 0:  65%|██████▍   | 11/17 [00:01<00:00, 10.55it/s]Predicting DataLoader 0:  71%|███████   | 12/17 [00:01<00:00, 10.76it/s]Predicting DataLoader 0:  76%|███████▋  | 13/17 [00:01<00:00, 11.04it/s]Predicting DataLoader 0:  82%|████████▏ | 14/17 [00:01<00:00, 11.11it/s]Predicting DataLoader 0:  88%|████████▊ | 15/17 [00:01<00:00, 11.40it/s]Predicting DataLoader 0:  94%|█████████▍| 16/17 [00:01<00:00, 11.43it/s]Predicting DataLoader 0: 100%|██████████| 17/17 [00:01<00:00, 11.66it/s]Predicting DataLoader 0: 100%|██████████| 17/17 [00:01<00:00, 11.66it/s]
+Saved predictions to C:\Users\srrp\Desktop\Discover_DK_OPF\GridFM_QV_work\3_teachers\physics_ablation\ood_base1\runs\T3a_swap4_d0\Base1_w0025_s0\eval\786144857291414185\1e4bbfda39d84aa0b08a3e37df770c2b\artifacts\test\dk118_qu_predictions.parquet

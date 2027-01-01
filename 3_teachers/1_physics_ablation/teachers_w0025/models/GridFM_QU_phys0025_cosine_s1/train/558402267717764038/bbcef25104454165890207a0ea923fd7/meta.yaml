@@ -1,0 +1,14 @@
+artifact_uri: file:C:\Users\srrp\Desktop\Discover_DK_OPF\GridFM_QV_work\3_teachers\code\..\physics_ablation\models\GridFM_QU_phys0025_cosine_s1\train/558402267717764038/bbcef25104454165890207a0ea923fd7/artifacts
+end_time: 1798048432372
+entry_point_name: ''
+experiment_id: '558402267717764038'
+lifecycle_stage: active
+run_id: bbcef25104454165890207a0ea923fd7
+run_name: GridFM_QU_phys0025_cosine_s1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1798044005170
+status: 3
+tags: []
+user_id: srrp

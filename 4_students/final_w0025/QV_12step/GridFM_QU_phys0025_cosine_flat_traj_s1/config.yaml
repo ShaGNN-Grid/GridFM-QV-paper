@@ -1,0 +1,61 @@
+seed: 1
+verbose: true
+task:
+  task_name: PowerFlowQU
+  qu_info: data/dk118_qu/qu_info.pt
+  qu_input_features:
+  - type
+  teacher_checkpoint: C:\Users\srrp\Desktop\Discover_DK_OPF\GridFM_QV_work\3_teachers\final_w0025\models\GridFM_QU_phys0025_cosine_s1\train\558402267717764038\bbcef25104454165890207a0ea923fd7\artifacts\model\best_model_state_dict.pt
+  teacher_config: C:\Users\srrp\Desktop\Discover_DK_OPF\GridFM_QV_work\3_teachers\final_w0025\models\GridFM_QU_phys0025_cosine_s1\config.yaml
+  kd_output: 0.75
+  flat_start: true
+  kd_traj: 0.75
+data:
+  baseMVA: 100
+  mask_value: 0.0
+  normalization: HeteroDataMVANormalizer
+  networks:
+  - dk118_qu
+  scenarios:
+  - 1000000
+  split_from_existing_files: data/dk118_qu/splits
+  val_ratio: 0.15
+  test_ratio: 0.15
+  workers: 8
+model:
+  attention_head: 4
+  edge_dim: 10
+  hidden_size: 24
+  input_bus_dim: 16
+  input_gen_dim: 6
+  output_bus_dim: 2
+  output_gen_dim: 1
+  num_layers: 12
+  type: GNS_heterogeneous
+optimizer:
+  beta1: 0.9
+  beta2: 0.999
+  learning_rate: 0.0005
+  lr_decay: 0.7
+  lr_patience: 5
+  scheduler: cosine
+  warmup_epochs: 5
+  min_lr: 1.0e-06
+training:
+  batch_size: 64
+  epochs: 200
+  loss_weights:
+  - 0.025
+  - 0.975
+  losses:
+  - LayeredWeightedPhysics
+  - MaskedBusMSE
+  loss_args:
+  - base_weight: 0.5
+  - {}
+  accelerator: auto
+  devices: auto
+  strategy: auto
+callbacks:
+  patience: 100
+  tol: 0

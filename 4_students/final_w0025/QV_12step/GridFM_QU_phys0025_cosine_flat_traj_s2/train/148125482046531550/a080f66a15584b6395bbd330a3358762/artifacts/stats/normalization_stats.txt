@@ -1,0 +1,3 @@
+Data Normalizer dk118_qu stats:
+{'baseMVA_orig': tensor(100.), 'baseMVA': tensor(78.5179), 'vn_kv_max': tensor(345.)}
+

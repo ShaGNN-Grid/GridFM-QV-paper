@@ -1,0 +1,14 @@
+artifact_uri: file:C:\Users\srrp\Desktop\Discover_DK_OPF\GridFM_QV_work\4_students\final_w0025\Base1_6step\GridFM_PF_noParkQ_phys0025_cosine_flat_distill_s2\train/640528833855200890/a8d931d083334455967163b278028d88/artifacts
+end_time: 1798268331403
+entry_point_name: ''
+experiment_id: '640528833855200890'
+lifecycle_stage: active
+run_id: a8d931d083334455967163b278028d88
+run_name: GridFM_PF_noParkQ_phys0025_cosine_flat_distill_s2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1798260387165
+status: 3
+tags: []
+user_id: srrp

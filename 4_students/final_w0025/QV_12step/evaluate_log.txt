@@ -1,0 +1,120 @@
+test scenarios: 1196 | train: 5489 | Q(U) buses: 32 | band (0.98, 1.04)
+PBE of the true solution (should be ~0): max 1.31e-04 MVA
+Test split: 1196 hours. Mean ± std over seeds. CurveCentre/TrainMean need no training.
+
+Primary (fair to all methods)
+
+| model | Vm MAE (pu) | Vm MAE Q(U) (pu) | Va MAE (deg) | Va MAE Q(U) (deg) | PBE mean (MVA) | PBE mean Q(U) (MVA) | viol band recall | viol band precision | viol band F1 | viol limits recall |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CurveCentre | 0.01117 | 0.0242 | 7.093 | 8.904 | 87.12 | 191.2 | 0.2301 | 0.0646 | 0.1009 | 0 |
+| TrainMean | 0.005214 | 0.004671 | 7.093 | 8.904 | 19.15 | 39.31 | 0.2011 | 0.847 | 0.325 | 0 |
+| GridFM_QU_phys0025_cosine_flat_distill | 0.001859 | 0.001411 | 0.3492 | 0.3941 | 1.23 | 1.355 | 0.3487 | 0.8992 | 0.5026 | 0 |
+| GridFM_QU_phys0025_cosine_flat | 0.00157 | 0.001135 | 0.308 | 0.3442 | 0.8414 | 0.9422 | 0.4311 | 0.9149 | 0.5861 | 0 |
+
+Violations on test buses: limits 24, band (0.98, 1.04) 5038 (recall is noisy when few).
+
+Secondary: decoder output at Q(U) park buses (GridFM_PF returns Pg = Qg = 0 by construction)
+
+| model | Qg MAE Q(U) (Mvar) | Pg MAE Q(U) (MW) |
+|---|---|---|
+| GridFM_QU_phys0025_cosine_flat_distill | 1.209 | 1.59e-06 |
+| GridFM_QU_phys0025_cosine_flat | 0.9366 | 1.59e-06 |
+test scenarios: 1196 | train: 5489 | Q(U) buses: 32 | band (0.98, 1.04)
+PBE of the true solution (should be ~0): max 1.31e-04 MVA
+Test split: 1196 hours. Mean ± std over seeds. CurveCentre/TrainMean need no training.
+
+Primary (fair to all methods)
+
+| model | Vm MAE (pu) | Vm MAE Q(U) (pu) | Va MAE (deg) | Va MAE Q(U) (deg) | PBE mean (MVA) | PBE mean Q(U) (MVA) | viol band recall | viol band precision | viol band F1 | viol limits recall |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CurveCentre | 0.01117 | 0.0242 | 7.093 | 8.904 | 87.12 | 191.2 | 0.2301 | 0.0646 | 0.1009 | 0 |
+| TrainMean | 0.005214 | 0.004671 | 7.093 | 8.904 | 19.15 | 39.31 | 0.2011 | 0.847 | 0.325 | 0 |
+| GridFM_QU_phys0025_cosine_flat_distill | 0.001639 | 0.001176 | 0.2925 | 0.3273 | 0.9511 | 1.041 | 0.3934 | 0.9262 | 0.5522 | 0 |
+| GridFM_QU_phys0025_cosine_flat | 0.001476 | 0.001089 | 0.3299 | 0.3715 | 0.8554 | 1.003 | 0.4653 | 0.9239 | 0.6189 | 0 |
+
+Violations on test buses: limits 24, band (0.98, 1.04) 5038 (recall is noisy when few).
+
+Secondary: decoder output at Q(U) park buses (GridFM_PF returns Pg = Qg = 0 by construction)
+
+| model | Qg MAE Q(U) (Mvar) | Pg MAE Q(U) (MW) |
+|---|---|---|
+| GridFM_QU_phys0025_cosine_flat_distill | 0.9742 | 1.59e-06 |
+| GridFM_QU_phys0025_cosine_flat | 0.9081 | 1.59e-06 |
+test scenarios: 1196 | train: 5489 | Q(U) buses: 32 | band (0.98, 1.04)
+PBE of the true solution (should be ~0): max 1.31e-04 MVA
+Test split: 1196 hours. Mean ± std over seeds. CurveCentre/TrainMean need no training.
+
+Primary (fair to all methods)
+
+| model | Vm MAE (pu) | Vm MAE Q(U) (pu) | Va MAE (deg) | Va MAE Q(U) (deg) | PBE mean (MVA) | PBE mean Q(U) (MVA) | viol band recall | viol band precision | viol band F1 | viol limits recall |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CurveCentre | 0.01117 | 0.0242 | 7.093 | 8.904 | 87.12 | 191.2 | 0.2301 | 0.0646 | 0.1009 | 0 |
+| TrainMean | 0.005214 | 0.004671 | 7.093 | 8.904 | 19.15 | 39.31 | 0.2011 | 0.847 | 0.325 | 0 |
+| GridFM_QU_phys0025_cosine_flat_distill | 0.001659 | 0.001249 | 0.2854 | 0.313 | 0.9834 | 1.037 | 0.3996 | 0.9221 | 0.5575 | 0 |
+| GridFM_QU_phys0025_cosine_flat | 0.002241 | 0.001728 | 0.4908 | 0.5577 | 1.753 | 2.049 | 0.2225 | 0.889 | 0.3559 | 0 |
+
+Violations on test buses: limits 24, band (0.98, 1.04) 5038 (recall is noisy when few).
+
+Secondary: decoder output at Q(U) park buses (GridFM_PF returns Pg = Qg = 0 by construction)
+
+| model | Qg MAE Q(U) (Mvar) | Pg MAE Q(U) (MW) |
+|---|---|---|
+| GridFM_QU_phys0025_cosine_flat_distill | 1.06 | 1.59e-06 |
+| GridFM_QU_phys0025_cosine_flat | 1.517 | 1.59e-06 |
+test scenarios: 1196 | train: 5489 | Q(U) buses: 32 | band (0.98, 1.04)
+PBE of the true solution (should be ~0): max 1.31e-04 MVA
+Test split: 1196 hours. Mean ± std over seeds. CurveCentre/TrainMean need no training.
+
+Primary (fair to all methods)
+
+| model | Vm MAE (pu) | Vm MAE Q(U) (pu) | Va MAE (deg) | Va MAE Q(U) (deg) | PBE mean (MVA) | PBE mean Q(U) (MVA) | viol band recall | viol band precision | viol band F1 | viol limits recall |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CurveCentre | 0.01117 | 0.0242 | 7.093 | 8.904 | 87.12 | 191.2 | 0.2301 | 0.0646 | 0.1009 | 0 |
+| TrainMean | 0.005214 | 0.004671 | 7.093 | 8.904 | 19.15 | 39.31 | 0.2011 | 0.847 | 0.325 | 0 |
+| GridFM_QU_phys0025_cosine_flat_traj | 0.001308 | 0.000903 | 0.2105 | 0.2377 | 0.6461 | 0.7262 | 0.5077 | 0.937 | 0.6586 | 0 |
+
+Violations on test buses: limits 24, band (0.98, 1.04) 5038 (recall is noisy when few).
+
+Secondary: decoder output at Q(U) park buses (GridFM_PF returns Pg = Qg = 0 by construction)
+
+| model | Qg MAE Q(U) (Mvar) | Pg MAE Q(U) (MW) |
+|---|---|---|
+| GridFM_QU_phys0025_cosine_flat_traj | 0.7416 | 1.59e-06 |
+test scenarios: 1196 | train: 5489 | Q(U) buses: 32 | band (0.98, 1.04)
+PBE of the true solution (should be ~0): max 1.31e-04 MVA
+Test split: 1196 hours. Mean ± std over seeds. CurveCentre/TrainMean need no training.
+
+Primary (fair to all methods)
+
+| model | Vm MAE (pu) | Vm MAE Q(U) (pu) | Va MAE (deg) | Va MAE Q(U) (deg) | PBE mean (MVA) | PBE mean Q(U) (MVA) | viol band recall | viol band precision | viol band F1 | viol limits recall |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CurveCentre | 0.01117 | 0.0242 | 7.093 | 8.904 | 87.12 | 191.2 | 0.2301 | 0.0646 | 0.1009 | 0 |
+| TrainMean | 0.005214 | 0.004671 | 7.093 | 8.904 | 19.15 | 39.31 | 0.2011 | 0.847 | 0.325 | 0 |
+| GridFM_QU_phys0025_cosine_flat_traj | 0.001341 | 0.0009926 | 0.3221 | 0.3488 | 0.9891 | 1.076 | 0.5832 | 0.9161 | 0.7127 | 0 |
+
+Violations on test buses: limits 24, band (0.98, 1.04) 5038 (recall is noisy when few).
+
+Secondary: decoder output at Q(U) park buses (GridFM_PF returns Pg = Qg = 0 by construction)
+
+| model | Qg MAE Q(U) (Mvar) | Pg MAE Q(U) (MW) |
+|---|---|---|
+| GridFM_QU_phys0025_cosine_flat_traj | 0.8349 | 1.59e-06 |
+test scenarios: 1196 | train: 5489 | Q(U) buses: 32 | band (0.98, 1.04)
+PBE of the true solution (should be ~0): max 1.31e-04 MVA
+Test split: 1196 hours. Mean ± std over seeds. CurveCentre/TrainMean need no training.
+
+Primary (fair to all methods)
+
+| model | Vm MAE (pu) | Vm MAE Q(U) (pu) | Va MAE (deg) | Va MAE Q(U) (deg) | PBE mean (MVA) | PBE mean Q(U) (MVA) | viol band recall | viol band precision | viol band F1 | viol limits recall |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CurveCentre | 0.01117 | 0.0242 | 7.093 | 8.904 | 87.12 | 191.2 | 0.2301 | 0.0646 | 0.1009 | 0 |
+| TrainMean | 0.005214 | 0.004671 | 7.093 | 8.904 | 19.15 | 39.31 | 0.2011 | 0.847 | 0.325 | 0 |
+| GridFM_QU_phys0025_cosine_flat_traj | 0.001232 | 0.000859 | 0.2794 | 0.3021 | 0.8729 | 0.9222 | 0.5582 | 0.9587 | 0.7056 | 0 |
+
+Violations on test buses: limits 24, band (0.98, 1.04) 5038 (recall is noisy when few).
+
+Secondary: decoder output at Q(U) park buses (GridFM_PF returns Pg = Qg = 0 by construction)
+
+| model | Qg MAE Q(U) (Mvar) | Pg MAE Q(U) (MW) |
+|---|---|---|
+| GridFM_QU_phys0025_cosine_flat_traj | 0.7218 | 1.59e-06 |

@@ -1,0 +1,14 @@
+artifact_uri: file:C:\Users\srrp\Desktop\Discover_DK_OPF\GridFM_QV_work\3_teachers\physics_ablation\season_split\models\GridFM_PF_noParkQ_phys0025_season_s1\train/303979951949126662/f9ac8e5e7767495aa233aa91b7e9d38d/artifacts
+end_time: 1798229526107
+entry_point_name: ''
+experiment_id: '303979951949126662'
+lifecycle_stage: active
+run_id: f9ac8e5e7767495aa233aa91b7e9d38d
+run_name: GridFM_PF_noParkQ_phys0025_season_s1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1798220597020
+status: 3
+tags: []
+user_id: srrp

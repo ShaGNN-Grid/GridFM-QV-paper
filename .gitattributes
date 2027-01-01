@@ -1,0 +1,4 @@
+*.pt binary
+*.parquet binary
+*.onnx binary
+*.engine binary

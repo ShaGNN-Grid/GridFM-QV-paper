@@ -1,0 +1,14 @@
+artifact_uri: file:C:\Users\srrp\Desktop\Discover_DK_OPF\GridFM_QV_work\3_teachers\final_w0025\models\GridFM_PF_phys0025_cosine_s2\train/115075505019167037/6cffab6e50b84a5fa86a408dd74f290f/artifacts
+end_time: 1798180361486
+entry_point_name: ''
+experiment_id: '115075505019167037'
+lifecycle_stage: active
+run_id: 6cffab6e50b84a5fa86a408dd74f290f
+run_name: GridFM_PF_phys0025_cosine_s2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1798176095664
+status: 3
+tags: []
+user_id: srrp
