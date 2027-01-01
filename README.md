@@ -77,3 +77,11 @@ python rescore.py --out check --runs ../1_physics_ablation/teachers_w0025/models
 - Weights of the physics-weight sweep runs other than w = 0.025 (configs and results are included).
 - graphkit's graph caches (`processed/`), rebuilt on first use.
 - The edge-inference benchmark on the NVIDIA Jetson Orin Nano.
+
+## License and sources
+
+- Code: Apache License 2.0 ([`LICENSE`](LICENSE)).
+- Dataset, trained models and results: CC BY 4.0 ([`LICENSE-DATA`](LICENSE-DATA)); please cite the paper.
+- Third-party inputs keep their own terms ([`NOTICE`](NOTICE)): the IEEE 118-bus case from PGLib-OPF and the
+  Energinet settlement data (Energi Data Service; source: Energinet). gridfm-graphkit and gridfm-datakit
+  (Apache 2.0) are installed from PyPI, not included; the Q(V) plugin builds on gridfm-graphkit.

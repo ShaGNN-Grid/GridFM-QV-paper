@@ -1,0 +1,20 @@
+GridFM with a Q(V) bus type: code, data and models
+Copyright 2026 S. R. R. Puthanpurayil, V. A. Sanduleac, R. Teodorescu
+
+The code is licensed under the Apache License 2.0 (LICENSE); the dataset, trained models and results under
+CC BY 4.0 (LICENSE-DATA).
+
+Third-party software and data
+-----------------------------
+
+gridfm-graphkit and gridfm-datakit (Apache License 2.0; M. Mazzonelli, A. Puech, T. Govindasamy,
+M. Mngomezulu et al.) are not included; they are installed from PyPI. The Q(V) plugin in 3_teachers/code/qu_gridfm/
+builds on gridfm-graphkit's classes and registries; qu_gridfm/decoders.py follows graphkit's PhysicsDecoderPF.
+
+2_data_generation/base_data/grid/pglib_opf_case118_ieee.m: IEEE 118-bus case from the IEEE PES Power Grid
+Library - Optimal Power Flow, v23.07 (https://github.com/power-grid-lib/pglib-opf), under its own license.
+
+2_data_generation/base_data/energinet/settlement.csv: "Production and Consumption - Settlement" (dataset 57),
+Energi Data Service. Source: Energinet (https://www.energidataservice.dk/), under Energinet's terms of use.
+
+pandapower (BSD 3-Clause) is used as an installed dependency and is not included.

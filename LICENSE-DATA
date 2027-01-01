@@ -1,0 +1,14 @@
+Dataset and trained models
+
+Copyright 2026 S. R. R. Puthanpurayil, V. A. Sanduleac, R. Teodorescu
+
+The dataset (2_data_generation/ML_input_dataset/, 2_data_generation/ood_test_data/, and the split data in
+3_teachers/2_season_split/data/), the trained model weights and the result files in this repository are licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You may share and adapt them for any purpose, provided you give appropriate credit (cite the paper), provide a
+link to the license, and indicate if changes were made.
+
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The input data in 2_data_generation/base_data/ come from third parties and keep their own terms (see NOTICE).
