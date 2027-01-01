@@ -1,0 +1,116 @@
+{
+ "ood_set": "T3a_swap8_d2",
+ "changes": {
+  "swap": 8,
+  "swap_seed": 2
+ },
+ "base": "C:\\Users\\srrp\\Desktop\\Discover_DK_OPF\\qu_experiment\\data",
+ "network": "dk118_qu",
+ "band": [
+  0.98,
+  1.04
+ ],
+ "hours_requested": 1196,
+ "hours_solved": 1189,
+ "failed_hours": [
+  "2026-02-10T16:00:00+00:00",
+  "2026-05-04T03:00:00+00:00",
+  "2026-06-08T00:00:00+00:00",
+  "2026-06-13T14:00:00+00:00",
+  "2026-06-20T01:00:00+00:00",
+  "2026-07-23T22:00:00+00:00",
+  "2026-08-02T05:00:00+00:00"
+ ],
+ "q_u_buses_1based": [
+  1,
+  4,
+  8,
+  10,
+  12,
+  15,
+  18,
+  19,
+  24,
+  26,
+  34,
+  36,
+  40,
+  42,
+  46,
+  49,
+  54,
+  55,
+  56,
+  61,
+  65,
+  72,
+  73,
+  74,
+  80,
+  87,
+  92,
+  99,
+  100,
+  104,
+  105,
+  111
+ ],
+ "checks": {
+  "law_max_err_mvar": 0.00010409638604214067,
+  "mean_abs_ideal_minus_truth_mvar": 2.378708309047658e-05,
+  "qu_buses_are_pq": true,
+  "vm_min": 0.9428434076085701,
+  "vm_max": 1.0615709045719803
+ },
+ "swaps": [
+  {
+   "park_from_bus": 6,
+   "park_to_bus": 56,
+   "technology": "wind",
+   "zone": "DK1"
+  },
+  {
+   "park_from_bus": 32,
+   "park_to_bus": 72,
+   "technology": "solar",
+   "zone": "DK2"
+  },
+  {
+   "park_from_bus": 103,
+   "park_to_bus": 105,
+   "technology": "solar",
+   "zone": "DK2"
+  },
+  {
+   "park_from_bus": 59,
+   "park_to_bus": 55,
+   "technology": "solar",
+   "zone": "DK1"
+  },
+  {
+   "park_from_bus": 25,
+   "park_to_bus": 99,
+   "technology": "wind",
+   "zone": "DK2"
+  },
+  {
+   "park_from_bus": 31,
+   "park_to_bus": 74,
+   "technology": "solar",
+   "zone": "DK2"
+  },
+  {
+   "park_from_bus": 89,
+   "park_to_bus": 104,
+   "technology": "wind",
+   "zone": "DK2"
+  },
+  {
+   "park_from_bus": 27,
+   "park_to_bus": 92,
+   "technology": "solar",
+   "zone": "DK2"
+  }
+ ],
+ "elapsed_s": 515.7213802998886
+}

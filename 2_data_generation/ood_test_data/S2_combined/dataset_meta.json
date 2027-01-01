@@ -1,0 +1,97 @@
+{
+ "ood_set": "S2_combined",
+ "changes": {
+  "random_curves": 0,
+  "q_gain": 0.9,
+  "swap": 4,
+  "swap_seed": 0
+ },
+ "base": "C:\\Users\\srrp\\Desktop\\Discover_DK_OPF\\qu_experiment\\data",
+ "network": "dk118_qu",
+ "band": [
+  0.98,
+  1.04
+ ],
+ "hours_requested": 1196,
+ "hours_solved": 1186,
+ "failed_hours": [
+  "2026-07-08T08:00:00+00:00",
+  "2026-07-08T09:00:00+00:00",
+  "2026-07-08T10:00:00+00:00",
+  "2026-07-08T11:00:00+00:00",
+  "2026-07-08T12:00:00+00:00",
+  "2026-07-27T08:00:00+00:00",
+  "2026-07-27T09:00:00+00:00",
+  "2026-08-10T13:00:00+00:00",
+  "2026-08-27T13:00:00+00:00",
+  "2026-08-27T14:00:00+00:00"
+ ],
+ "q_u_buses_1based": [
+  1,
+  6,
+  8,
+  10,
+  12,
+  15,
+  18,
+  19,
+  24,
+  25,
+  26,
+  27,
+  31,
+  32,
+  34,
+  36,
+  40,
+  42,
+  46,
+  49,
+  54,
+  55,
+  59,
+  61,
+  65,
+  77,
+  80,
+  87,
+  100,
+  103,
+  104,
+  110
+ ],
+ "checks": {
+  "law_max_err_mvar": 0.00016465177864155578,
+  "mean_abs_ideal_minus_truth_mvar": 1.962675091467278,
+  "qu_buses_are_pq": true,
+  "vm_min": 0.9355632262911134,
+  "vm_max": 1.0829027408704959
+ },
+ "swaps": [
+  {
+   "park_from_bus": 73,
+   "park_to_bus": 77,
+   "technology": "wind",
+   "zone": "DK2"
+  },
+  {
+   "park_from_bus": 4,
+   "park_to_bus": 55,
+   "technology": "wind",
+   "zone": "DK1"
+  },
+  {
+   "park_from_bus": 89,
+   "park_to_bus": 110,
+   "technology": "wind",
+   "zone": "DK2"
+  },
+  {
+   "park_from_bus": 111,
+   "park_to_bus": 104,
+   "technology": "wind",
+   "zone": "DK2"
+  }
+ ],
+ "elapsed_s": 461.1399962999858
+}

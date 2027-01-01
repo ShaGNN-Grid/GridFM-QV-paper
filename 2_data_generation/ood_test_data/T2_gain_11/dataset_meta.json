@@ -1,0 +1,57 @@
+{
+ "ood_set": "T2_gain_11",
+ "changes": {
+  "q_gain": 1.1
+ },
+ "base": "C:\\Users\\srrp\\Desktop\\Discover_DK_OPF\\qu_experiment\\data",
+ "network": "dk118_qu",
+ "band": [
+  0.98,
+  1.04
+ ],
+ "hours_requested": 1196,
+ "hours_solved": 1196,
+ "failed_hours": [],
+ "q_u_buses_1based": [
+  1,
+  4,
+  6,
+  8,
+  10,
+  12,
+  15,
+  18,
+  19,
+  24,
+  25,
+  26,
+  27,
+  31,
+  32,
+  34,
+  36,
+  40,
+  42,
+  46,
+  49,
+  54,
+  59,
+  61,
+  65,
+  73,
+  80,
+  87,
+  89,
+  100,
+  103,
+  111
+ ],
+ "checks": {
+  "law_max_err_mvar": 0.00013273068174513014,
+  "mean_abs_ideal_minus_truth_mvar": 2.138572077868883,
+  "qu_buses_are_pq": true,
+  "vm_min": 0.8973952046426709,
+  "vm_max": 1.0540236417214273
+ },
+ "elapsed_s": 514.000447000144
+}

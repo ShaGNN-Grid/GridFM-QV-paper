@@ -1,0 +1,166 @@
+{
+  "solver": "pandapower AC power flow (Newton-Raphson) + pp_dk Q(V)/Q-limit Newton loop",
+  "pandapower_version": "3.5.6",
+  "arm": "dk118_qu",
+  "qfactor": null,
+  "disabled_renewable_control_fraction": 0.0,
+  "tolerances": {
+    "qv_mvar": 1e-05,
+    "q_limit_mvar": 0.0001,
+    "v_side_pu": 1e-06,
+    "loss_mw": 1e-06
+  },
+  "config": {
+    "seed": 42,
+    "sampling": "targeted",
+    "max_hours": 8,
+    "primary_solve": "ac_opf",
+    "pf_comparison": {
+      "enabled": false
+    },
+    "fleet": "discover54",
+    "synchronous_voltage_control": "all",
+    "scale": "ieee_peak_complete",
+    "sources": {
+      "case": "../data/grid/pglib_opf_case118_ieee.m",
+      "roles": "../data/generators/original_roles.csv",
+      "settlement": "../data/energinet/settlement.csv",
+      "mapping": "../data/zones/zonal_map.csv",
+      "site_roles": "C:\\Users\\srrp\\AppData\\Local\\Temp\\tmpg67pdqd9\\site_roles.csv",
+      "case3": "../data/case3_layout/case3_renew_80_template.m",
+      "case3_registry": "../data/case3_layout/case3_registry.csv"
+    },
+    "capacity": {
+      "renewable_peak_headroom": 1.2,
+      "synchronous_peak_headroom": 1.1
+    },
+    "reactive": {
+      "renewable_q_fraction": 0.33,
+      "inverter_s_over_p": 1.06,
+      "night_q_available": true,
+      "synchronous_q_min_fraction": -0.2,
+      "synchronous_q_max_fraction": 0.4,
+      "load_q_factor": 1.0,
+      "synchronous_pq_q_fraction": 0.0
+    },
+    "volt_var": {
+      "v_points": [
+        0.94,
+        0.99,
+        1.01,
+        1.06
+      ],
+      "voltage_setpoint": 1.0
+    },
+    "hvdc": {
+      "great_belt": "measured_ends",
+      "q_over_p": 0.0,
+      "allocation": "station_rating"
+    },
+    "branches": {
+      "discover_six_uprates": true
+    },
+    "pf": {
+      "max_function_evaluations": 500,
+      "residual_tolerance_pu": 1e-07,
+      "maximum_starts": 2,
+      "allow_reference_q_limit_switch": true
+    },
+    "holdout": {
+      "enabled": true,
+      "hour_reasons": [
+        "max_load",
+        "max_onshore"
+      ],
+      "disabled_renewable_control_fraction": 0.75,
+      "reactive_load_factors": [
+        1.0,
+        1.35,
+        1.7
+      ]
+    },
+    "opf": {
+      "max_iter": 200,
+      "max_cpu_seconds": 25,
+      "allocation_penalty": 0.001,
+      "reactive_penalty": 1e-05
+    }
+  },
+  "input_hashes": {
+    "case": "b1af0833849040c04babc3700631cff0d9afa66b79c5d3e13ae79bdf516cec78",
+    "roles": "c0e3f523f19d2a6c61ac40f4908c83583a307b23c24b828ad5507b16f82a2faa",
+    "settlement": "ea3d28e4895e4a5fb1700ae2ad62868bcbe4b6bd74f8e49eef395673b1dfc947",
+    "mapping": "3097633c277ae020b2d522579a7263014a46bafb7b5b29d78af39689ba2211cf",
+    "site_roles": "a196f8dd260eecd6c86d2ddf7ee90f3849dae6f17916bd93ab61926e4388fb47"
+  },
+  "code_hashes": {
+    "pp_dk.py": "fe4b56bc5413ae3f51391eaf16e3c03f28a5cddc764eabf93823981d6a0c6698",
+    "inputs.py": "9fb2555e42f56e8af13233e8777ac74a1d9e951afe40ccb3ea2f757574d9cb1c",
+    "export_data.py": "4323ab40c981389319afbcdfda96044a76ba11fd5b369d3b4bb3981849666e1b"
+  },
+  "scale": 0.5528366058496651,
+  "voltage_schedule": {
+    "setpoints": {
+      "61": 1.0357969136401124,
+      "65": 1.039920119361417,
+      "69": 1.0089940808542823,
+      "75": 1.006670042258588,
+      "76": 1.0216114845054403,
+      "84": 1.010621261770393,
+      "89": 1.0047231850634772,
+      "90": 1.0087178283271454,
+      "106": 1.0090404669607498,
+      "109": 1.0104427076527192,
+      "111": 1.0035686299036772,
+      "112": 1.032724498185594,
+      "115": 0.9800016140748137,
+      "68": 1.0399995174867995,
+      "5": 1.05,
+      "31": 1.03,
+      "102": 1.02,
+      "58": 1.05,
+      "24": 0.98,
+      "30": 1.05,
+      "88": 0.99,
+      "26": 1.02
+    },
+    "curve_centres": {
+      "0": 1.05,
+      "3": 1.05,
+      "7": 0.95,
+      "9": 0.97,
+      "11": 1.05,
+      "14": 1.05,
+      "17": 1.05,
+      "18": 1.05,
+      "23": 1.02,
+      "25": 1.0,
+      "33": 1.01,
+      "35": 1.05,
+      "39": 1.05,
+      "41": 1.04,
+      "45": 1.0,
+      "48": 1.02,
+      "53": 1.04,
+      "60": 1.05,
+      "64": 0.98,
+      "72": 1.0,
+      "79": 1.02,
+      "86": 0.99,
+      "99": 1.03,
+      "110": 1.0,
+      "55": 1.02,
+      "71": 1.02,
+      "104": 1.01,
+      "54": 1.02,
+      "98": 1.02,
+      "73": 1.0,
+      "103": 1.02,
+      "91": 1.01
+    }
+  },
+  "hours": 1196,
+  "converged": 1189,
+  "max_budget_error_mw": 7.606281656080682e-06,
+  "elapsed_seconds": 512.1791575001553
+}
